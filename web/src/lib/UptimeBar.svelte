@@ -16,6 +16,7 @@
 			{#snippet content()}
 				<span class="block">{formatDay(d.date)}</span>
 				{#if d.level !== 'none'}<span class="block">업타임 {percent(d.avail)}</span>{/if}
+				{#if d.ms !== null}<span class="block">평균 응답 {d.ms}ms</span>{/if}
 				<span class="block font-normal opacity-80">{NOTE[d.level]}</span>
 			{/snippet}
 			<span class="bar bar-{d.level}"></span>

@@ -8,6 +8,11 @@ export function kstDay(date) {
 	return new Date(date.getTime() + KST_OFFSET_MS).toISOString().slice(0, 10);
 }
 
+/** 그날 평균 응답 시간(ms). 집계가 없으면 null. */
+export function avgMs(day) {
+	return day?.msN ? Math.round(day.ms / day.msN) : null;
+}
+
 /** 업타임(%). 응답 지연은 접속 가능으로 본다. 집계가 없으면 null. */
 export function availability(day) {
 	if (!day) return null;
@@ -29,7 +34,7 @@ export function lastDays(site, now = new Date()) {
 	return Array.from({ length: DAYS }, (_, i) => {
 		const date = kstDay(new Date(now.getTime() - (DAYS - 1 - i) * 86400000));
 		const day = site.days[date];
-		return { date, day, avail: availability(day), level: levelOf(day) };
+		return { date, day, avail: availability(day), ms: avgMs(day), level: levelOf(day) };
 	});
 }
 

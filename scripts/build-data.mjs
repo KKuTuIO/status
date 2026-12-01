@@ -41,13 +41,21 @@ export function kstDay(iso) {
 	return new Date(new Date(iso).getTime() + KST_OFFSET_MS).toISOString().slice(0, 10);
 }
 
-/** 새 기록이면 그날 집계에 더하고 true를 돌려준다. */
-export function addSample(site, sample) {
+/**
+ * 새 기록이면 그날 집계에 더하고 true를 돌려준다.
+ * withPing이면 응답 시간도 합산한다(장애 중 기록은 시간이 의미 없어 뺀다). 게임 서버는 국가에 종속돼 핑을 재지 않는다.
+ */
+export function addSample(site, sample, withPing = false) {
 	if (!sample.lastUpdated || sample.lastUpdated === site.lastSample) return false;
 	const status = ['up', 'down', 'degraded'].includes(sample.status) ? sample.status : null;
 	if (!status) return false;
 	const day = (site.days[kstDay(sample.lastUpdated)] ??= { up: 0, down: 0, degraded: 0 });
 	day[status] += 1;
+	const ms = Number(sample.responseTime);
+	if (withPing && status !== 'down' && ms > 0) {
+		day.ms = (day.ms ?? 0) + ms;
+		day.msN = (day.msN ?? 0) + 1;
+	}
 	site.lastSample = sample.lastUpdated;
 	return true;
 }
@@ -97,9 +105,10 @@ async function main() {
 		const historyFile = join(ROOT, 'history', `${def.slug}.yml`);
 		if (existsSync(historyFile)) {
 			const h = parseHistory(readFileSync(historyFile, 'utf8'));
-			addSample(site, h);
+			const withPing = site.group !== 'game';
+			addSample(site, h, withPing);
 			site.status = h.status ?? 'unknown';
-			site.responseTime = Number(h.responseTime) || null;
+			site.responseTime = withPing && h.status !== 'down' ? Number(h.responseTime) || null : null;
 			site.checkedAt = h.lastUpdated ?? null;
 		} else {
 			site.status ??= 'unknown';
