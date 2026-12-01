@@ -32,8 +32,9 @@
 </div>
 
 <style>
-	.bars { display: flex; gap: 2px; height: 2.25rem; touch-action: manipulation; }
-	.bar { display: block; flex: 1 1 0; height: 100%; min-width: 2px; border-radius: 2px; }
+	.bars { display: flex; gap: 1px; height: 2.25rem; touch-action: manipulation; }
+	@media (min-width: 640px) { .bars { gap: 2px; } }
+	.bar { display: block; flex: 1 1 0; height: 100%; min-width: 0; border-radius: 2px; }
 	.bars :global(.bar) { transition: opacity 0.1s; }
 	.bars:hover :global(.bar:not(:hover)) { opacity: 0.45; }
 	.bar-ok { background: var(--kk-accent); }
