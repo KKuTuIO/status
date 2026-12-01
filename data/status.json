@@ -1,0 +1,69 @@
+{
+	"sites": [
+		{
+			"days": {},
+			"lastSample": null,
+			"slug": "web",
+			"name": "웹 서버",
+			"group": "service",
+			"status": "unknown"
+		},
+		{
+			"days": {},
+			"lastSample": null,
+			"slug": "game-0",
+			"name": "감자 채널",
+			"group": "game",
+			"status": "unknown"
+		},
+		{
+			"days": {},
+			"lastSample": null,
+			"slug": "game-1",
+			"name": "냉이 채널",
+			"group": "game",
+			"status": "unknown"
+		},
+		{
+			"days": {},
+			"lastSample": null,
+			"slug": "game-2",
+			"name": "다래 채널",
+			"group": "game",
+			"status": "unknown"
+		},
+		{
+			"days": {},
+			"lastSample": null,
+			"slug": "wiki",
+			"name": "리오위키",
+			"group": "service",
+			"status": "unknown"
+		},
+		{
+			"days": {},
+			"lastSample": null,
+			"slug": "cs",
+			"name": "고객지원",
+			"group": "service",
+			"status": "unknown"
+		},
+		{
+			"days": {},
+			"lastSample": null,
+			"slug": "cdn",
+			"name": "CDN 서버",
+			"group": "service",
+			"status": "unknown"
+		},
+		{
+			"days": {},
+			"lastSample": null,
+			"slug": "static",
+			"name": "정적 에셋 서버",
+			"group": "service",
+			"status": "unknown"
+		}
+	],
+	"incidents": []
+}

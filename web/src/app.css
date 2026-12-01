@@ -1,0 +1,13 @@
+@layer theme, base, components, utilities;
+@import 'tailwindcss';
+
+@import '@kkutuio/ui/theme.css';
+@import '@kkutuio/ui/fonts.css';
+@import '@kkutuio/ui/icons.css';
+
+html { word-break: keep-all; overflow-wrap: anywhere; }
+body { margin: 0; }
+
+@layer components {
+	.kk-btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.375rem; }
+}

@@ -1,0 +1,41 @@
+owner: KKuTuIO
+repo: status
+
+# 점검은 GitHub Actions(uptime.yml)가 5분마다 돌리고, 결과는 history/*.yml에 커밋된다.
+sites:
+  - name: 웹 서버
+    slug: web
+    url: https://kkutu.io
+    maxResponseTime: 8000
+  - name: 감자 채널
+    slug: game-0
+    check: tcp-ping
+    url: ws.kkutu.io
+    port: 21000
+  - name: 냉이 채널
+    slug: game-1
+    check: tcp-ping
+    url: ws.kkutu.io
+    port: 22000
+  - name: 다래 채널
+    slug: game-2
+    check: tcp-ping
+    url: ws.kkutu.io
+    port: 23000
+  - name: 리오위키
+    slug: wiki
+    url: https://kkutu.wiki/w/%EB%8C%80%EB%AC%B8
+  - name: 고객지원
+    slug: cs
+    url: https://cs.kkutu.io
+  - name: CDN 서버
+    slug: cdn
+    url: https://cdn.kkutu.io/robots.txt
+  - name: 정적 에셋 서버
+    slug: static
+    url: https://static.kkutu.io/schedule.json
+
+# 사용하는 시크릿만 허용한다. 둘 다 선택 사항.
+secrets:
+  - NOTIFICATION_DISCORD_WEBHOOK_URL
+  - USER_AGENT
