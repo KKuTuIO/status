@@ -5,6 +5,7 @@
 	import ServiceRow from '$lib/ServiceRow.svelte';
 	import { OVERALL, ago, duration, formatDateTime, minutesAgo, overall } from '$lib/status.js';
 
+	const SITE_URL = 'https://kkutuio.github.io/status';
 	const DATA_URL = 'https://raw.githubusercontent.com/KKuTuIO/status/main/data/status.json';
 	const REPO_URL = 'https://github.com/KKuTuIO/status';
 	const GROUPS = [
@@ -49,7 +50,12 @@
 
 <svelte:head>
 	<title>끄투리오 상태</title>
-	<meta name="description" content="끄투리오 웹, 게임 서버, 위키, 고객지원, CDN의 실시간 가동 상태" />
+	<meta name="description" content="각종 끄투리오 서비스의 운영 현황을 실시간으로 확인할 수 있습니다." />
+	<meta name="theme-color" content="#3553A0" />
+	<meta property="og:title" content="끄투리오 상태" />
+	<meta property="og:description" content="각종 끄투리오 서비스의 운영 현황을 실시간으로 확인할 수 있습니다." />
+	<meta property="og:image" content="{SITE_URL}/og.png" />
+	<meta name="twitter:card" content="summary" />
 </svelte:head>
 
 <main class="mx-auto max-w-3xl px-4 pt-10 pb-16 sm:pt-16">
