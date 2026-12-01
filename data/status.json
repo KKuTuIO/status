@@ -1,68 +1,132 @@
 {
 	"sites": [
 		{
-			"days": {},
-			"lastSample": null,
+			"days": {
+				"2026-12-01": {
+					"up": 1,
+					"down": 0,
+					"degraded": 0
+				}
+			},
+			"lastSample": "2026-12-01T00:36:00.290Z",
 			"slug": "web",
 			"name": "웹 서버",
 			"group": "service",
-			"status": "unknown"
+			"status": "up",
+			"responseTime": 2362,
+			"checkedAt": "2026-12-01T00:36:00.290Z"
 		},
 		{
-			"days": {},
-			"lastSample": null,
+			"days": {
+				"2026-12-01": {
+					"up": 1,
+					"down": 0,
+					"degraded": 0
+				}
+			},
+			"lastSample": "2026-12-01T00:36:01.226Z",
 			"slug": "game-0",
 			"name": "감자 채널",
 			"group": "game",
-			"status": "unknown"
+			"status": "up",
+			"responseTime": 128,
+			"checkedAt": "2026-12-01T00:36:01.226Z"
 		},
 		{
-			"days": {},
-			"lastSample": null,
+			"days": {
+				"2026-12-01": {
+					"up": 1,
+					"down": 0,
+					"degraded": 0
+				}
+			},
+			"lastSample": "2026-12-01T00:36:02.121Z",
 			"slug": "game-1",
 			"name": "냉이 채널",
 			"group": "game",
-			"status": "unknown"
+			"status": "up",
+			"responseTime": 130,
+			"checkedAt": "2026-12-01T00:36:02.121Z"
 		},
 		{
-			"days": {},
-			"lastSample": null,
+			"days": {
+				"2026-12-01": {
+					"up": 1,
+					"down": 0,
+					"degraded": 0
+				}
+			},
+			"lastSample": "2026-12-01T00:36:03.025Z",
 			"slug": "game-2",
 			"name": "다래 채널",
 			"group": "game",
-			"status": "unknown"
+			"status": "up",
+			"responseTime": 130,
+			"checkedAt": "2026-12-01T00:36:03.025Z"
 		},
 		{
-			"days": {},
-			"lastSample": null,
+			"days": {
+				"2026-12-01": {
+					"up": 1,
+					"down": 0,
+					"degraded": 0
+				}
+			},
+			"lastSample": "2026-12-01T00:36:03.817Z",
 			"slug": "wiki",
 			"name": "리오위키",
 			"group": "service",
-			"status": "unknown"
+			"status": "up",
+			"responseTime": 550,
+			"checkedAt": "2026-12-01T00:36:03.817Z"
 		},
 		{
-			"days": {},
-			"lastSample": null,
+			"days": {
+				"2026-12-01": {
+					"up": 1,
+					"down": 0,
+					"degraded": 0
+				}
+			},
+			"lastSample": "2026-12-01T00:36:04.491Z",
 			"slug": "cs",
 			"name": "고객지원",
 			"group": "service",
-			"status": "unknown"
+			"status": "up",
+			"responseTime": 183,
+			"checkedAt": "2026-12-01T00:36:04.491Z"
 		},
 		{
-			"days": {},
-			"lastSample": null,
+			"days": {
+				"2026-12-01": {
+					"up": 1,
+					"down": 0,
+					"degraded": 0
+				}
+			},
+			"lastSample": "2026-12-01T00:36:04.889Z",
 			"slug": "cdn",
 			"name": "CDN 서버",
 			"group": "service",
-			"status": "unknown"
+			"status": "up",
+			"responseTime": 147,
+			"checkedAt": "2026-12-01T00:36:04.889Z"
 		},
 		{
-			"days": {},
-			"lastSample": null,
+			"days": {
+				"2026-12-01": {
+					"up": 1,
+					"down": 0,
+					"degraded": 0
+				}
+			},
+			"lastSample": "2026-12-01T00:36:05.319Z",
 			"slug": "static",
 			"name": "정적 에셋 서버",
 			"group": "service",
-			"status": "unknown"
+			"status": "up",
+			"responseTime": 149,
+			"checkedAt": "2026-12-01T00:36:05.319Z"
 		}
 	],
 	"incidents": []
