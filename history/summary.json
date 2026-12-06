@@ -76,18 +76,21 @@
     "url": "https://kkutu.wiki/w/%EB%8C%80%EB%AC%B8",
     "icon": "https://icons.duckduckgo.com/ip3/kkutu.wiki.ico",
     "slug": "wiki",
-    "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
-    "time": 296,
-    "timeDay": 42,
-    "timeWeek": 296,
-    "timeMonth": 296,
-    "timeYear": 296,
-    "dailyMinutesDown": {}
+    "status": "up",
+    "uptime": "91.26%",
+    "uptimeDay": "55.05%",
+    "uptimeWeek": "91.26%",
+    "uptimeMonth": "91.26%",
+    "uptimeYear": "91.26%",
+    "time": 397,
+    "timeDay": 320,
+    "timeWeek": 397,
+    "timeMonth": 397,
+    "timeYear": 397,
+    "dailyMinutesDown": {
+      "2026-12-06": 242,
+      "2026-12-05": 405
+    }
   },
   {
     "name": "고객지원",
