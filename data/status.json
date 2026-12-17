@@ -86,18 +86,20 @@
 					"msN": 1
 				},
 				"2026-12-17": {
-					"up": 0,
+					"up": 1,
 					"down": 1,
-					"degraded": 0
+					"degraded": 0,
+					"ms": 738,
+					"msN": 1
 				}
 			},
-			"lastSample": "2026-12-16T22:00:05.079Z",
+			"lastSample": "2026-12-17T02:13:01.038Z",
 			"slug": "wiki",
 			"name": "리오위키",
 			"group": "service",
-			"status": "down",
-			"responseTime": null,
-			"checkedAt": "2026-12-16T22:00:05.079Z"
+			"status": "up",
+			"responseTime": 738,
+			"checkedAt": "2026-12-17T02:13:01.038Z"
 		},
 		{
 			"days": {
@@ -152,7 +154,7 @@
 		{
 			"slug": "wiki",
 			"startedAt": "2026-12-16T22:00:05Z",
-			"resolvedAt": null,
+			"resolvedAt": "2026-12-17T02:13:03Z",
 			"url": "https://github.com/KKuTuIO/status/issues/3"
 		},
 		{
