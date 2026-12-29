@@ -76,17 +76,17 @@
     "url": "https://kkutu.wiki/w/%EB%8C%80%EB%AC%B8",
     "icon": "https://icons.duckduckgo.com/ip3/kkutu.wiki.ico",
     "slug": "wiki",
-    "status": "down",
-    "uptime": "95.31%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "95.31%",
-    "uptimeYear": "95.31%",
-    "time": 395,
-    "timeDay": 109,
-    "timeWeek": 109,
-    "timeMonth": 395,
-    "timeYear": 395,
+    "status": "up",
+    "uptime": "94.39%",
+    "uptimeDay": "72.69%",
+    "uptimeWeek": "96.10%",
+    "uptimeMonth": "94.39%",
+    "uptimeYear": "94.39%",
+    "time": 489,
+    "timeDay": 768,
+    "timeWeek": 768,
+    "timeMonth": 489,
+    "timeYear": 489,
     "dailyMinutesDown": {
       "2026-12-06": 400,
       "2026-12-05": 405,
@@ -95,7 +95,8 @@
       "2026-12-16": 120,
       "2026-12-19": 134,
       "2026-12-18": 524,
-      "2026-12-28": 0
+      "2026-12-29": 219,
+      "2026-12-28": 175
     }
   },
   {
